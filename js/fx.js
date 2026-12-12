@@ -145,6 +145,7 @@
   function dust() {
     const c = $("#dust");
     if (!c) return;
+    if ("IntersectionObserver" in window) new IntersectionObserver((e) => root.classList.toggle("hero-off", !e[0].isIntersecting)).observe($(".hero"));
     const ctx = c.getContext("2d");
     let w = 0, h = 0, dpr = 1, parts = [], visible = true, rafId = 0;
     const COLORS = ["255,200,46", "201,176,255", "255,255,255", "155,87,255"];
@@ -155,7 +156,7 @@
       w = r.width; h = r.height;
       c.width = w * dpr; c.height = h * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const n = Math.min(70, Math.round((w * h) / 20000));
+      const n = Math.min(window.innerWidth < 900 ? 24 : 70, Math.round((w * h) / 20000));
       parts = Array.from({ length: n }, () => spawn(true));
     }
     function spawn(any) {
