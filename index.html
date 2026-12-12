@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Açaí Vibes — Seu momento mais gostoso começa aqui</title>
+<meta name="description" content="Açaí Vibes: açaí tradicional e especial, barcas, milkshakes e sobremesas. Monte o seu açaí do seu jeito e peça pelo WhatsApp. Site demonstrativo.">
+<meta name="theme-color" content="#12041f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Açaí Vibes — Seu momento mais gostoso começa aqui">
+<meta property="og:description" content="Combinações irresistíveis, ingredientes selecionados e aquele sabor que transforma qualquer momento.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero-1024.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/hero-1024.jpg" imagesrcset="assets/img/hero-560.jpg 560w, assets/img/hero-1024.jpg 1024w" imagesizes="(max-width: 900px) 100vw, 52vw" fetchpriority="high">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/boot.js"></script>
+</head>
+<body>
+
+<!-- ============================ SPRITE SVG ============================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="g-kiwi" cx="50%" cy="50%" r="55%"><stop offset="0" stop-color="#d4f07a"/><stop offset="1" stop-color="#6fae1f"/></radialGradient>
+    <linearGradient id="g-straw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5468"/><stop offset="1" stop-color="#c10f30"/></linearGradient>
+    <radialGradient id="g-banana" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#f3d27c"/></radialGradient>
+    <radialGradient id="g-berry" cx="36%" cy="30%" r="75%"><stop offset="0" stop-color="#9b4fd6"/><stop offset=".5" stop-color="#4e1a7e"/><stop offset="1" stop-color="#1b0633"/></radialGradient>
+    <radialGradient id="g-grape" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#b57cff"/><stop offset="1" stop-color="#5a1fb0"/></radialGradient>
+    <linearGradient id="g-logo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a45cff"/><stop offset="1" stop-color="#4c14a8"/></linearGradient>
+
+    <symbol id="f-kiwi" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="47" fill="#8a6a35"/>
+      <circle cx="50" cy="50" r="43" fill="url(#g-kiwi)"/>
+      <g stroke="#e7f6a0" stroke-width="1.4" opacity=".55" stroke-linecap="round">
+        <path d="M50 22V10M50 78v12M22 50H10M78 50h12M30 30l-8-8M70 70l8 8M70 30l8-8M30 70l-8 8"/>
+      </g>
+      <ellipse cx="50" cy="50" rx="15" ry="14" fill="#f6f8cf"/>
+      <g fill="#1d1a10">
+        <ellipse cx="50" cy="30" rx="1.7" ry="3.4"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(30 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(60 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(90 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(120 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(150 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(180 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(210 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(240 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(270 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(300 50 50)"/><ellipse cx="50" cy="30" rx="1.7" ry="3.4" transform="rotate(330 50 50)"/>
+      </g>
+      <path d="M18 34a36 36 0 0 1 22-18" stroke="#fff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="f-strawberry" viewBox="0 0 100 100">
+      <path d="M50 95C20 78 8 52 13 35c4-14 22-17 37-10 15-7 33-4 37 10 5 17-7 43-37 60Z" fill="url(#g-straw)"/>
+      <path d="M50 84C30 71 22 52 26 41c3-9 15-10 24-5 9-5 21-4 24 5 4 11-4 30-24 43Z" fill="#ffb3bd" opacity=".9"/>
+      <path d="M50 70C41 62 38 52 41 46c3-5 7-4 9-2 2-2 6-3 9 2 3 6 0 16-9 24Z" fill="#fff0f1"/>
+      <g stroke="#ff8a98" stroke-width="1.6" stroke-linecap="round" opacity=".8"><path d="M50 44V30M43 48l-9-8M57 48l9-8M38 58l-9-3M62 58l9-3"/></g>
+      <path d="M50 24l-10-13 9 5 1-9 1 9 9-5Z" fill="#3f9b3a"/>
+      <path d="M18 36a38 38 0 0 1 14-10" stroke="#fff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="f-banana" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#e9c35f"/>
+      <circle cx="50" cy="50" r="41" fill="url(#g-banana)"/>
+      <circle cx="50" cy="50" r="22" fill="none" stroke="#e8c970" stroke-width="1.5" opacity=".7"/>
+      <circle cx="50" cy="50" r="6" fill="#d8b04e"/>
+      <g fill="#6a4a1c"><circle cx="50" cy="38" r="1.7"/><circle cx="61" cy="45" r="1.7"/><circle cx="57" cy="58" r="1.7"/><circle cx="43" cy="58" r="1.7"/><circle cx="39" cy="45" r="1.7"/></g>
+      <path d="M17 38a36 36 0 0 1 18-18" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="f-mango" viewBox="0 0 100 100">
+      <polygon points="50,8 91,29 50,50 9,29" fill="#ffd95e"/>
+      <polygon points="9,29 50,50 50,93 9,72" fill="#ffb12a"/>
+      <polygon points="91,29 50,50 50,93 91,72" fill="#f08f12"/>
+      <polygon points="50,8 91,29 50,50 9,29" fill="url(#g-banana)" opacity=".35"/>
+      <path d="M16 36l28 14" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="f-grape" viewBox="0 0 100 100">
+      <g>
+        <circle cx="36" cy="38" r="14" fill="url(#g-grape)"/><circle cx="64" cy="38" r="14" fill="url(#g-grape)"/>
+        <circle cx="50" cy="56" r="14" fill="url(#g-grape)"/><circle cx="30" cy="62" r="13" fill="url(#g-grape)"/><circle cx="70" cy="62" r="13" fill="url(#g-grape)"/>
+        <circle cx="50" cy="80" r="12" fill="url(#g-grape)"/>
+        <path d="M50 24c0-8 5-12 12-13" stroke="#3f9b3a" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <g fill="#fff" opacity=".5"><ellipse cx="31" cy="32" rx="4" ry="2.5"/><ellipse cx="59" cy="32" rx="4" ry="2.5"/><ellipse cx="45" cy="50" rx="4" ry="2.5"/></g>
+      </g>
+    </symbol>
+
+    <symbol id="f-berry" viewBox="0 0 100 100">
+      <circle cx="50" cy="52" r="40" fill="url(#g-berry)"/>
+      <ellipse cx="38" cy="38" rx="11" ry="7" fill="#fff" opacity=".28" transform="rotate(-30 38 38)"/>
+      <path d="M50 14c-2-8-9-10-14-9 1 6 6 10 14 9ZM50 14c3-8 10-9 14-8-1 6-6 9-14 8Z" fill="#6bbf4a"/>
+    </symbol>
+
+    <symbol id="f-spark" viewBox="0 0 40 40">
+      <path d="M20 0c1.5 11 8 18.500 20 20-12 1.500-18.500 9-20 20C18.500 29 12 21.500 0 20 12 18.500 18.500 11 20 0Z" fill="currentColor"/>
+    </symbol>
+
+    <!-- logo: berry + onda "vibes" -->
+    <symbol id="logo-mark" viewBox="0 0 48 48">
+      <defs><clipPath id="lm-clip"><circle cx="24" cy="29" r="15.500"/></clipPath></defs>
+      <path d="M24 13.500C23 8 19 5 14 5c0 5 4 8.500 10 8.500Z" fill="#c9b0ff"/>
+      <path d="M24 13.500C25 8 29 5 34 5c0 5-4 8.500-10 8.500Z" fill="#ffc82e"/>
+      <circle cx="24" cy="29" r="15.500" fill="url(#g-logo)"/>
+      <g clip-path="url(#lm-clip)">
+        <path d="M6 31q4.500-7 9 0t9 0t9 0t9 0" fill="none" stroke="#ffc82e" stroke-width="3.400" stroke-linecap="round"/>
+        <ellipse cx="17" cy="22" rx="5" ry="3" fill="#fff" opacity=".3" transform="rotate(-30 17 22)"/>
+      </g>
+    </symbol>
+
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.200l2 11.500a1.500 1.500 0 0 0 1.500 1.250h8.600a1.500 1.500 0 0 0 1.450-1.100L20.500 8H6.200" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.500" cy="20.500" r="1.400" fill="currentColor"/><circle cx="17" cy="20.500" r="1.400" fill="currentColor"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 7V4.500h4V7M6.500 7l1 13h9l1-13M10 11v6M14 11v6" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.800l2.800 5.800 6.300.9-4.600 4.400 1.100 6.300L12 17.200 6.400 20.200l1.100-6.300L2.900 9.500l6.300-.9Z" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.100 7-11.500A7 7 0 0 0 5 9.500C5 14.900 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><circle cx="12" cy="9.500" r="2.500" fill="none" stroke="currentColor" stroke-width="1.800"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.800"/><path d="M12 7v5.500l3.500 2" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/></symbol>
+    <symbol id="i-whats" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.500-1.200A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M8.800 8.500c.3 3 2.800 5.800 6 6.800l1.300-1.500-2.200-1.100-.9.800c-.9-.4-1.800-1.200-2.300-2.200l.8-.9-1-2.200Z" fill="currentColor"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.800"/><g fill="currentColor"><circle cx="9" cy="9" r="1.300"/><circle cx="15" cy="9" r="1.300"/><circle cx="12" cy="12" r="1.300"/><circle cx="9" cy="15" r="1.300"/><circle cx="15" cy="15" r="1.300"/></g></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="17" cy="7" r="1.100" fill="currentColor"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 4v10.500a3.500 3.500 0 1 1-3.500-3.500M14 4c.4 2.600 2 4 4.500 4.200" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8.500h2.500V5H14a3.500 3.500 0 0 0-3.500 3.500V11H8v3.500h2.500V21H14v-6.500h2.500L17 11h-3V9a.5.500 0 0 1 .5-.5Z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="1.800"/><path d="M10.500 9.500v5l4.500-2.500Z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============================= LOADER ============================== -->
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="loader__inner">
+    <div class="loader__cup" aria-hidden="true">
+      <svg viewBox="0 0 120 150" width="120" height="150">
+        <defs><clipPath id="ld-clip"><path d="M18 20h84l-9 112q-1 8-9 8H36q-8 0-9-8Z"/></clipPath></defs>
+        <g clip-path="url(#ld-clip)">
+          <rect class="loader__fill" x="0" y="20" width="120" height="130" fill="url(#g-logo)"/>
+          <path class="loader__wave" d="M-120 40q15-9 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V160H-120Z" fill="#ffc82e" opacity=".9"/>
+        </g>
+        <path d="M18 20h84l-9 112q-1 8-9 8H36q-8 0-9-8Z" fill="none" stroke="#c9b0ff" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="60" cy="20" rx="42" ry="5" fill="none" stroke="#c9b0ff" stroke-width="3"/>
+      </svg>
+    </div>
+    <div class="loader__brand">AÇAÍ <span>VIBES</span></div>
+    <div class="loader__count"><span id="loaderPct">0</span>%</div>
+  </div>
+</div>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================== NAVBAR ============================== -->
+<header class="nav" id="nav">
+  <div class="nav__bar">
+    <a class="logo" href="#inicio" aria-label="Açaí Vibes — início">
+      <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="logo__word">AÇAÍ<b>VIBES</b></span>
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#inicio" data-spy="inicio">Início</a>
+      <a href="#cardapio" data-spy="cardapio">Cardápio</a>
+      <a href="#monte" data-spy="monte">Monte seu açaí</a>
+      <a href="#cardapio" data-filter="sobremesa">Sobremesas</a>
+      <a href="#sobre" data-spy="sobre">Sobre nós</a>
+      <a href="#contato" data-spy="contato">Contato</a>
+    </nav>
+    <div class="nav__end">
+      <button class="cart-btn" id="cartBtn" type="button" aria-label="Abrir carrinho" aria-haspopup="dialog">
+        <svg class="ico" aria-hidden="true"><use href="#i-cart"/></svg>
+        <span class="cart-btn__count" id="cartCount" aria-live="polite">0</span>
+      </button>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mmenu" id="mobileMenu" aria-hidden="true">
+  <nav class="mmenu__nav" aria-label="Menu mobile">
+    <a href="#inicio">Início</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#monte">Monte seu açaí</a>
+    <a href="#cardapio" data-filter="sobremesa">Sobremesas</a>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <p class="mmenu__slogan">Seu momento mais gostoso começa aqui.</p>
+</div>
+
+<main id="conteudo">
+
+<!-- =============================== HERO =============================== -->
+<section class="hero" id="inicio" aria-labelledby="heroTitle">
+  <div class="hero__bg" aria-hidden="true"><i></i><i></i><i></i></div>
+  <canvas class="hero__dust" id="dust" aria-hidden="true"></canvas>
+
+  <div class="hero__fruits" aria-hidden="true">
+    <svg class="fx fx--far"  style="--x:46%;--y:12%;--w:54px;--r:-14deg;--d:0s;--z:.5"><use href="#f-banana"/></svg>
+    <svg class="fx fx--far"  style="--x:6%;--y:30%;--w:46px;--r:20deg;--d:-2s;--z:.6"><use href="#f-mango"/></svg>
+    <svg class="fx fx--mid"  style="--x:43%;--y:79%;--w:78px;--r:12deg;--d:-4s;--z:1"><use href="#f-kiwi"/></svg>
+    <svg class="fx fx--mid"  style="--x:93%;--y:16%;--w:86px;--r:-18deg;--d:-1s;--z:1.1"><use href="#f-strawberry"/></svg>
+    <svg class="fx fx--mid"  style="--x:3%;--y:74%;--w:70px;--r:10deg;--d:-3s;--z:1"><use href="#f-berry"/></svg>
+    <svg class="fx fx--near" style="--x:88%;--y:76%;--w:132px;--r:24deg;--d:-5s;--z:1.8"><use href="#f-kiwi"/></svg>
+    <svg class="fx fx--near" style="--x:50%;--y:92%;--w:104px;--r:-20deg;--d:-2.500s;--z:1.6"><use href="#f-mango"/></svg>
+    <svg class="fx fx--far"  style="--x:76%;--y:6%;--w:38px;--r:0deg;--d:-6s;--z:.5"><use href="#f-grape"/></svg>
+  </div>
+
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <h1 class="hero__title" id="heroTitle" aria-label="Seu dia merece um açaí desse.">
+        <span class="ln" aria-hidden="true"><span class="w">SEU</span> <span class="w">DIA</span></span>
+        <span class="ln" aria-hidden="true"><span class="w">MERECE</span> <span class="w">UM</span></span>
+        <span class="ln ln--gold" aria-hidden="true"><span class="w">AÇAÍ</span> <span class="w">DESSE.</span></span>
+      </h1>
+      <p class="hero__sub">Combinações irresistíveis, ingredientes selecionados e aquele sabor que transforma qualquer momento.</p>
+      <div class="hero__cta">
+        <a class="btn btn--gold btn--lg" href="#monte"><span>MONTAR MEU AÇAÍ</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost btn--lg" href="#cardapio"><span>EXPLORAR CARDÁPIO</span></a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__halo" aria-hidden="true"></div>
+      <img class="hero__cup" src="assets/img/hero-1024.jpg" srcset="assets/img/hero-560.jpg 560w, assets/img/hero-1024.jpg 1024w" sizes="(max-width: 900px) 100vw, 52vw" width="1024" height="1024" alt="Copo de açaí em camadas com morango, banana, kiwi, manga, granola, leite em pó e Nutella" fetchpriority="high">
+      <div class="hero__seal" aria-hidden="true">
+        <svg viewBox="0 0 160 160">
+          <defs><path id="sealPath" d="M80 80m-60 0a60 60 0 1 1 120 0a60 60 0 1 1-120 0"/></defs>
+          <circle cx="80" cy="80" r="78" fill="#ffc82e"/>
+          <circle cx="80" cy="80" r="72" fill="none" stroke="#2c0f52" stroke-width="1" stroke-dasharray="2 4"/>
+          <text class="seal__text"><textPath href="#sealPath" startOffset="0">FEITO NA HORA • INGREDIENTES SELECIONADOS • </textPath></text>
+          <use href="#f-berry" x="48" y="48" width="64" height="64"/>
+        </svg>
+      </div>
+      <div class="hero__price"><small>a partir de</small><strong>R$ 14,90</strong></div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>AÇAÍ TRADICIONAL</span><i></i><span>AÇAÍ ESPECIAL</span><i></i><span>BARCAS</span><i></i><span>MILKSHAKES</span><i></i><span>SOBREMESAS</span><i></i><span>MONTE DO SEU JEITO</span><i></i>
+      <span>AÇAÍ TRADICIONAL</span><i></i><span>AÇAÍ ESPECIAL</span><i></i><span>BARCAS</span><i></i><span>MILKSHAKES</span><i></i><span>SOBREMESAS</span><i></i><span>MONTE DO SEU JEITO</span><i></i>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MAIS VENDIDOS ========================== -->
+<section class="sec sec--dark best" id="vendidos" aria-labelledby="bestTitle">
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <h2 id="bestTitle" class="h2">Os três que <em>todo mundo</em> pede.</h2>
+      <p class="lead">Os campeões de pedido da casa. Se for a sua primeira vez, comece por aqui.</p>
+    </header>
+    <div class="best__grid" id="bestGrid"></div>
+  </div>
+</section>
+
+<!-- ============================== CARDÁPIO ============================= -->
+<section class="sec sec--light menu" id="cardapio" aria-labelledby="menuTitle">
+  <div class="wrap">
+    <header class="sec__head sec__head--row" data-reveal>
+      <div>
+        <h2 id="menuTitle" class="h2">Cardápio completo.</h2>
+        <p class="lead">Escolha a categoria e monte o seu pedido. Todos os preços são fictícios e demonstrativos.</p>
+      </div>
+      <p class="menu__count"><b id="menuCount">0</b> itens</p>
+    </header>
+
+    <div class="tabs" id="tabs" role="tablist" aria-label="Categorias do cardápio" data-reveal></div>
+    <div class="grid" id="menuGrid" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============================ MONTE SEU AÇAÍ ========================= -->
+<section class="sec sec--dark builder" id="monte" aria-labelledby="buildTitle">
+  <div class="builder__glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <h2 id="buildTitle" class="h2">Monte o <em>seu</em> açaí.</h2>
+      <p class="lead">Escolha o tamanho, a base, as frutas e as coberturas. A prévia e o preço mudam na hora.</p>
+    </header>
+
+    <div class="builder__layout">
+      <div class="builder__preview" data-reveal>
+        <div class="stage">
+          <svg class="stage__fruit" style="--x:6%;--y:14%;--w:58px;--d:0s" aria-hidden="true"><use href="#f-strawberry"/></svg>
+          <svg class="stage__fruit" style="--x:82%;--y:10%;--w:52px;--d:-2s" aria-hidden="true"><use href="#f-kiwi"/></svg>
+          <svg class="stage__fruit" style="--x:86%;--y:62%;--w:46px;--d:-4s" aria-hidden="true"><use href="#f-mango"/></svg>
+          <svg class="stage__fruit" style="--x:4%;--y:66%;--w:50px;--d:-3s" aria-hidden="true"><use href="#f-banana"/></svg>
+          <svg id="cupSvg" class="cup" viewBox="30 0 260 450" role="img" aria-label="Prévia do seu açaí"></svg>
+        </div>
+        <div class="summary" aria-live="polite">
+          <h3 class="summary__title">Seu açaí</h3>
+          <ul class="summary__list" id="summaryList"></ul>
+          <div class="summary__total">
+            <span>Total</span>
+            <strong id="buildPrice">R$ 0,00</strong>
+          </div>
+          <div class="summary__actions">
+            <button class="btn btn--gold" id="buildAdd" type="button"><span>ADICIONAR AO CARRINHO</span><svg class="ico" aria-hidden="true"><use href="#i-cart"/></svg></button>
+            <button class="btn btn--ghost btn--icon" id="buildRandom" type="button"><svg class="ico" aria-hidden="true"><use href="#i-dice"/></svg><span>Surpreenda-me</span></button>
+            <button class="btn btn--text" id="buildReset" type="button">Limpar</button>
+          </div>
+        </div>
+      </div>
+
+      <form class="builder__form" id="builderForm" novalidate>
+        <fieldset class="step" data-reveal>
+          <legend>Tamanho</legend>
+          <div class="chips" id="optSize"></div>
+        </fieldset>
+        <fieldset class="step" data-reveal>
+          <legend>Base</legend>
+          <div class="chips chips--wide" id="optBase"></div>
+        </fieldset>
+        <fieldset class="step" data-reveal>
+          <legend>Frutas</legend>
+          <div class="chips" id="optFruits"></div>
+        </fieldset>
+        <fieldset class="step" data-reveal>
+          <legend>Acompanhamentos</legend>
+          <div class="chips" id="optExtras"></div>
+        </fieldset>
+        <fieldset class="step" data-reveal>
+          <legend>Coberturas</legend>
+          <div class="chips" id="optToppings"></div>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SOBRE NÓS ============================ -->
+<section class="sec sec--light about" id="sobre" aria-labelledby="aboutTitle">
+  <div class="wrap about__grid">
+    <div class="about__text" data-reveal>
+      <h2 id="aboutTitle" class="h2">Cada pedido, uma <em>pequena festa.</em></h2>
+      <p class="about__quote">Acreditamos que os melhores momentos merecem sabores especiais. Por isso, selecionamos ingredientes de qualidade e criamos combinações irresistíveis para transformar cada pedido em uma experiência única.</p>
+      <p>A Açaí Vibes nasceu numa bancada de cozinha, com um liquidificador, muita fruta e a ideia fixa de que açaí bom é açaí gelado na medida, cremoso e servido com generosidade. Hoje o cardápio vai do copo clássico às barcas para a mesa toda.</p>
+      <p class="fine">História fictícia criada para esta demonstração.</p>
+      <dl class="stats">
+        <div><dt>itens no cardápio</dt><dd><b data-count id="statItems">0</b></dd></div>
+        <div><dt>tamanhos de açaí</dt><dd><b data-count id="statSizes">0</b></dd></div>
+        <div><dt>combinações no montador</dt><dd><b data-count id="statCombos">0</b></dd></div>
+      </dl>
+    </div>
+
+    <div class="about__art" data-reveal>
+      <figure class="collage">
+        <img class="collage__a" src="assets/img/taca-560.jpg" srcset="assets/img/taca-560.jpg 560w, assets/img/taca-1024.jpg 1024w" sizes="(max-width: 900px) 70vw, 30vw" width="560" height="560" alt="Taça de açaí com camadas de granola, kiwi, morango e cobertura de chocolate" loading="lazy">
+        <img class="collage__b" src="assets/img/barca-560.jpg" srcset="assets/img/barca-560.jpg 560w, assets/img/barca-1024.jpg 1024w" sizes="(max-width: 900px) 50vw, 22vw" width="560" height="560" alt="Barca de açaí com frutas, granola e leite em pó" loading="lazy">
+        <svg class="collage__shop" viewBox="0 0 320 260" role="img" aria-label="Ilustração da fachada de uma açaíteria com toldo roxo e letreiro luminoso">
+          <rect width="320" height="260" rx="22" fill="#2c0f52"/>
+          <rect x="0" y="190" width="320" height="70" fill="#1d0836"/>
+          <g>
+            <path d="M24 70h272l14 44H10Z" fill="#7a2cff"/>
+            <path d="M24 70h34l-8 44H10Zm68 0h34l-4 44H80Zm68 0h34l0 44h-34Zm68 0h34l4 44h-34Zm68 0h34l14 44h-34Z" fill="#c9b0ff"/>
+            <path d="M10 114q20 16 40 0t40 0t40 0t40 0t40 0t40 0t40 0t30 0" fill="#7a2cff" stroke="#7a2cff" stroke-width="2"/>
+          </g>
+          <rect x="70" y="26" width="180" height="32" rx="10" fill="#12041f" stroke="#ffc82e" stroke-width="2.500"/>
+          <text x="160" y="48" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="18" fill="#ffc82e" letter-spacing="1.500">AÇAÍ VIBES</text>
+          <rect x="30" y="134" width="260" height="56" rx="6" fill="#12041f"/>
+          <rect x="40" y="142" width="64" height="40" rx="4" fill="#3b1470"/>
+          <rect x="120" y="142" width="64" height="40" rx="4" fill="#3b1470"/>
+          <rect x="200" y="142" width="80" height="40" rx="4" fill="#3b1470"/>
+          <rect x="20" y="186" width="280" height="14" rx="5" fill="#ffc82e"/>
+          <g transform="translate(46 160)"><use href="#f-berry" width="28" height="28"/></g>
+          <g transform="translate(132 156)"><use href="#f-strawberry" width="30" height="30"/></g>
+          <g transform="translate(214 154)"><use href="#f-kiwi" width="30" height="30"/><use href="#f-banana" x="34" width="26" height="26" y="4"/></g>
+          <g transform="translate(224 202)">
+            <path d="M0 0h26l-3 38H3Z" fill="#c9b0ff" opacity=".35"/><path d="M2 8h22l-2 30H4Z" fill="url(#g-logo)"/>
+            <path d="M34 0h26l-3 38H37Z" fill="#c9b0ff" opacity=".35"/><path d="M36 8h22l-2 30H38Z" fill="url(#g-logo)"/>
+          </g>
+        </svg>
+        <figcaption class="collage__cap">Imagens ilustrativas</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== AVALIAÇÕES =========================== -->
+<section class="sec sec--violet reviews" id="avaliacoes" aria-labelledby="revTitle">
+  <div class="wrap">
+    <header class="sec__head sec__head--row" data-reveal>
+      <div>
+        <h2 id="revTitle" class="h2">Quem provou, <em>voltou.</em></h2>
+        <p class="lead">Avaliações demonstrativas, escritas para ilustrar o layout. Nenhuma pessoa real foi citada.</p>
+      </div>
+      <div class="rating" aria-label="Nota média demonstrativa 4,8 de 5">
+        <b>4,8</b>
+        <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <small>nota demonstrativa</small>
+      </div>
+    </header>
+    <div class="rev" id="revGrid"></div>
+  </div>
+</section>
+
+<!-- ============================== LOCALIZAÇÃO ========================== -->
+<section class="sec sec--light visit" id="contato" aria-labelledby="visitTitle">
+  <div class="wrap">
+    <header class="sec__head" data-reveal>
+      <h2 id="visitTitle" class="h2">Passe aqui. <em>Ou peça aí.</em></h2>
+      <p class="lead">Dados fictícios de demonstração: nenhuma empresa real existe neste endereço ou telefone.</p>
+    </header>
+    <div class="visit__grid">
+      <div class="map" data-reveal>
+        <svg viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa ilustrativo com a localização demonstrativa da loja">
+          <rect width="640" height="460" fill="#e8dcff"/>
+          <path d="M0 330C120 300 190 380 330 350s210-90 310-40v150H0Z" fill="#cdb4ff" opacity=".6"/>
+          <g fill="#f6f1ff">
+            <rect x="40" y="40" width="150" height="90" rx="10"/><rect x="220" y="40" width="110" height="90" rx="10"/><rect x="360" y="40" width="130" height="90" rx="10"/><rect x="520" y="40" width="90" height="90" rx="10"/>
+            <rect x="40" y="165" width="90" height="100" rx="10"/><rect x="160" y="165" width="170" height="100" rx="10"/><rect x="360" y="165" width="80" height="100" rx="10"/><rect x="470" y="165" width="140" height="100" rx="10"/>
+            <rect x="40" y="300" width="130" height="70" rx="10"/><rect x="200" y="300" width="130" height="70" rx="10"/><rect x="360" y="300" width="120" height="70" rx="10"/><rect x="510" y="300" width="100" height="70" rx="10"/>
+          </g>
+          <g fill="#b6e3a4" opacity=".9"><rect x="360" y="165" width="80" height="100" rx="10"/></g>
+          <g stroke="#fff" stroke-width="14" stroke-linecap="round" fill="none"><path d="M0 148H640"/><path d="M0 282H640"/><path d="M205 0V460"/><path d="M345 0V460"/><path d="M495 0V460"/></g>
+          <path d="M0 148H640M0 282H640M205 0V460M345 0V460M495 0V460" stroke="#ffc82e" stroke-width="2" stroke-dasharray="10 12" fill="none" opacity=".9"/>
+          <text x="222" y="143" font-family="Hanken Grotesk, sans-serif" font-size="12" font-weight="700" fill="#7a2cff">AV. DAS FRUTAS</text>
+          <text x="216" y="277" font-family="Hanken Grotesk, sans-serif" font-size="12" font-weight="700" fill="#7a2cff">RUA DOS GIRASSÓIS</text>
+          <g class="map__pin" transform="translate(345 148)">
+            <circle r="34" fill="#7a2cff" opacity=".18"><animate attributeName="r" values="18;40;18" dur="2.800s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;0;.35" dur="2.800s" repeatCount="indefinite"/></circle>
+            <path d="M0 0C-30-38-24-62 0-62s30 24 0 62Z" transform="translate(0 0)" fill="#2c0f52"/>
+            <circle cy="-40" r="14" fill="#ffc82e"/>
+            <use href="#logo-mark" x="-11" y="-51" width="22" height="22"/>
+          </g>
+        </svg>
+        <span class="map__tag">Mapa ilustrativo</span>
+      </div>
+
+      <div class="visit__info" data-reveal>
+        <div class="card-info">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Endereço demonstrativo</h3>
+          <p>Av. das Frutas Vermelhas, 1000<br>Bairro Imaginário · Cidade Exemplo — UF<br>CEP 00000-000</p>
+          <button class="btn btn--dark" id="openLocation" type="button"><span>ABRIR LOCALIZAÇÃO</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <div class="card-info">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg> Funcionamento <span class="open-pill" id="openPill" hidden></span></h3>
+          <table class="hours" id="hoursTable">
+            <tbody>
+              <tr data-days="1,2,3,4"><th>Segunda a quinta</th><td>11h às 22h</td></tr>
+              <tr data-days="5,6"><th>Sexta e sábado</th><td>11h às 23h30</td></tr>
+              <tr data-days="0"><th>Domingo</th><td>12h às 22h</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card-info">
+          <h3><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg> Telefone demonstrativo</h3>
+          <p class="phone">(00) 0000-0000</p>
+          <p class="fine">Número fictício. Os pedidos do site seguem para o WhatsApp configurado pela loja.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =============================== FOOTER ============================== -->
+<footer class="foot">
+  <div class="foot__cta wrap">
+    <p>Bateu aquela vontade?</p>
+    <a class="btn btn--gold btn--lg" href="#monte"><span>MONTAR MEU AÇAÍ</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <a class="logo" href="#inicio" aria-label="Açaí Vibes — início">
+        <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="logo__word">AÇAÍ<b>VIBES</b></span>
+      </a>
+      <p>Seu momento mais gostoso começa aqui.</p>
+      <div class="social" id="social">
+        <button type="button" data-net="instagram" aria-label="Instagram (demonstrativo)"><svg class="ico"><use href="#i-insta"/></svg></button>
+        <button type="button" data-net="tiktok" aria-label="TikTok (demonstrativo)"><svg class="ico"><use href="#i-tiktok"/></svg></button>
+        <button type="button" data-net="facebook" aria-label="Facebook (demonstrativo)"><svg class="ico"><use href="#i-facebook"/></svg></button>
+        <button type="button" data-net="youtube" aria-label="YouTube (demonstrativo)"><svg class="ico"><use href="#i-youtube"/></svg></button>
+      </div>
+    </div>
+    <nav class="foot__col" aria-label="Links rápidos">
+      <h3>Links rápidos</h3>
+      <a href="#inicio">Início</a><a href="#cardapio">Cardápio</a><a href="#monte">Monte seu açaí</a><a href="#sobre">Sobre nós</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a>
+    </nav>
+    <nav class="foot__col" aria-label="Categorias">
+      <h3>Categorias</h3>
+      <a href="#cardapio" data-filter="tradicional">Açaí Tradicional</a><a href="#cardapio" data-filter="especial">Açaí Especial</a><a href="#cardapio" data-filter="barca">Barca de Açaí</a><a href="#cardapio" data-filter="shake">Milkshakes</a><a href="#cardapio" data-filter="sobremesa">Sobremesas</a>
+    </nav>
+    <div class="foot__col">
+      <h3>Contato</h3>
+      <p>Av. das Frutas Vermelhas, 1000<br>Cidade Exemplo — UF</p>
+      <p>(00) 0000-0000</p>
+      <h3 class="foot__h3b">Horários</h3>
+      <p>Seg a qui · 11h às 22h<br>Sex e sáb · 11h às 23h30<br>Dom · 12h às 22h</p>
+    </div>
+  </div>
+  <div class="foot__legal wrap">
+    <p>© <span id="year">2026</span> Açaí Vibes. Todos os direitos reservados.</p>
+    <p>Site de demonstração: marca, preços, endereço, telefone, redes e avaliações são fictícios.</p>
+  </div>
+</footer>
+
+<div class="buildbar" id="buildBar" aria-label="Resumo do seu açaí">
+  <div><small>Seu açaí</small><b id="buildBarPrice">R$ 0,00</b></div>
+  <button class="btn btn--gold" id="buildBarAdd" type="button"><span>ADICIONAR</span><svg class="ico" aria-hidden="true"><use href="#i-cart"/></svg></button>
+</div>
+
+<!-- ============================ CARRINHO (DRAWER) ====================== -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true" tabindex="-1">
+  <header class="drawer__head">
+    <h2 id="drawerTitle">Seu carrinho</h2>
+    <button class="icon-btn" id="drawerClose" type="button" aria-label="Fechar carrinho"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </header>
+
+  <!-- vista: carrinho -->
+  <div class="drawer__view" id="viewCart">
+    <div class="drawer__scroll">
+      <ul class="lines" id="cartLines"></ul>
+      <div class="empty" id="cartEmpty" hidden>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#f-berry"/></svg>
+        <h3>Seu carrinho está vazio</h3>
+        <p>Que tal começar com um açaí montado do seu jeito?</p>
+        <a class="btn btn--gold" href="#cardapio" data-close-drawer><span>VER CARDÁPIO</span></a>
+      </div>
+    </div>
+    <footer class="drawer__foot" id="cartFoot">
+      <dl class="totals">
+        <div><dt>Subtotal</dt><dd id="cartSubtotal">R$ 0,00</dd></div>
+        <div class="totals__big"><dt>Total</dt><dd id="cartTotal">R$ 0,00</dd></div>
+      </dl>
+      <p class="fine">Taxa de entrega demonstrativa é calculada na finalização, se você escolher delivery.</p>
+      <button class="btn btn--gold btn--block" id="goCheckout" type="button"><span>FINALIZAR PEDIDO</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button class="btn btn--ghost btn--block" type="button" data-close-drawer><span>CONTINUAR COMPRANDO</span></button>
+      <button class="btn btn--text btn--block" type="button" id="clearCart"><svg class="ico" aria-hidden="true"><use href="#i-trash"/></svg> Esvaziar carrinho</button>
+    </footer>
+  </div>
+
+  <!-- vista: checkout -->
+  <form class="drawer__view" id="viewCheckout" hidden novalidate>
+    <div class="drawer__scroll">
+      <button class="back" type="button" id="backToCart"><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg> Voltar ao carrinho</button>
+      <h3 class="form-title">Dados do pedido</h3>
+
+      <div class="field" data-field="name">
+        <label for="fName">Seu nome</label>
+        <input id="fName" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Como podemos te chamar?" required>
+        <p class="err" role="alert"></p>
+      </div>
+
+      <fieldset class="field seg" data-field="mode">
+        <legend>Como você quer receber?</legend>
+        <label><input type="radio" name="mode" value="retirada" checked><span>Retirada</span></label>
+        <label><input type="radio" name="mode" value="delivery"><span>Delivery <small id="feeLabel"></small></span></label>
+      </fieldset>
+
+      <div class="addr" id="addrBlock" hidden>
+        <div class="field" data-field="street"><label for="fStreet">Rua e número</label><input id="fStreet" name="street" type="text" autocomplete="address-line1" maxlength="100" placeholder="Rua das Frutas, 123"><p class="err" role="alert"></p></div>
+        <div class="field-row">
+          <div class="field" data-field="district"><label for="fDistrict">Bairro</label><input id="fDistrict" name="district" type="text" autocomplete="address-level3" maxlength="60"><p class="err" role="alert"></p></div>
+          <div class="field" data-field="comp"><label for="fComp">Complemento</label><input id="fComp" name="comp" type="text" maxlength="40" placeholder="Apto, bloco… (opcional)"></div>
+        </div>
+        <div class="field" data-field="ref"><label for="fRef">Ponto de referência</label><input id="fRef" name="ref" type="text" maxlength="60" placeholder="Opcional"></div>
+      </div>
+
+      <fieldset class="field pay" data-field="pay">
+        <legend>Forma de pagamento</legend>
+        <label><input type="radio" name="pay" value="Pix"><span>Pix</span></label>
+        <label><input type="radio" name="pay" value="Cartão de crédito"><span>Cartão de crédito</span></label>
+        <label><input type="radio" name="pay" value="Cartão de débito"><span>Cartão de débito</span></label>
+        <label><input type="radio" name="pay" value="Dinheiro"><span>Dinheiro</span></label>
+        <p class="err" role="alert"></p>
+      </fieldset>
+      <div class="field" data-field="change" id="changeBlock" hidden><label for="fChange">Troco para quanto?</label><input id="fChange" name="change" type="text" inputmode="decimal" maxlength="9" placeholder="Ex.: 50,00 (opcional)"></div>
+
+      <div class="field" data-field="notes">
+        <label for="fNotes">Observações do pedido</label>
+        <textarea id="fNotes" name="notes" rows="3" maxlength="300" placeholder="Sem granola, capricha na Nutella…"></textarea>
+      </div>
+    </div>
+    <footer class="drawer__foot">
+      <dl class="totals">
+        <div><dt>Subtotal</dt><dd id="coSub">R$ 0,00</dd></div>
+        <div id="coFeeRow" hidden><dt>Taxa de entrega</dt><dd id="coFee">R$ 0,00</dd></div>
+        <div class="totals__big"><dt>Total</dt><dd id="coTotal">R$ 0,00</dd></div>
+      </dl>
+      <button class="btn btn--gold btn--block" id="sendOrder" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg><span>ENVIAR PEDIDO PELO WHATSAPP</span></button>
+    </footer>
+  </form>
+
+  <!-- vista: WhatsApp não configurado -->
+  <div class="drawer__view" id="viewNoWa" hidden>
+    <div class="drawer__scroll notice">
+      <div class="notice__art" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#f-berry"/></svg></div>
+      <h3>WhatsApp ainda não configurado</h3>
+      <p>Seu pedido está salvo e organizado, mas esta loja ainda não definiu o número que recebe os pedidos. Quem administra o site precisa preencher <code>WHATSAPP_NUMBER</code> no arquivo <code>js/config.js</code>.</p>
+      <div class="notice__preview"><div class="notice__label">Mensagem pronta para envio</div><pre id="msgPreview"></pre></div>
+      <button class="btn btn--dark btn--block" id="copyMsg" type="button"><span>COPIAR RESUMO DO PEDIDO</span></button>
+    </div>
+    <footer class="drawer__foot">
+      <a class="btn btn--gold btn--block" href="#cardapio" data-close-drawer><span>VOLTAR AO CARDÁPIO</span></a>
+      <button class="btn btn--text btn--block" type="button" id="noWaBack">Voltar ao carrinho</button>
+    </footer>
+  </div>
+
+  <!-- vista: enviado -->
+  <div class="drawer__view" id="viewSent" hidden>
+    <div class="drawer__scroll notice">
+      <div class="notice__art notice__art--ok" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></div>
+      <h3>Pedido pronto no WhatsApp</h3>
+      <p>Abrimos o WhatsApp com a mensagem preenchida. Se não abriu, use o botão abaixo e aperte enviar para a loja receber o seu pedido.</p>
+    </div>
+    <footer class="drawer__foot">
+      <a class="btn btn--gold btn--block" id="openWa" href="#" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-whats"/></svg><span>ABRIR WHATSAPP</span></a>
+      <button class="btn btn--ghost btn--block" type="button" id="sentNew"><span>FAZER UM NOVO PEDIDO</span></button>
+      <button class="btn btn--text btn--block" type="button" id="sentKeep">Manter itens no carrinho</button>
+    </footer>
+  </div>
+</aside>
+
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/pricing.js"></script>
+<script src="js/util.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/builder.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
