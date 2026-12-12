@@ -149,6 +149,9 @@
 
   function open(view) {
     lastFocus = document.activeElement;
+    clearTimeout(open.t);
+    drawer().classList.add("show");
+    void drawer().offsetWidth; // reflow: permite animar a entrada depois do display
     drawer().setAttribute("aria-hidden", "false");
     drawer().classList.add("open");
     $("#scrim").hidden = false;
@@ -162,6 +165,7 @@
   function close() {
     drawer().classList.remove("open");
     drawer().setAttribute("aria-hidden", "true");
+    open.t = setTimeout(() => drawer().classList.remove("show"), 650);
     $("#scrim").classList.remove("open");
     setTimeout(() => { $("#scrim").hidden = true; }, 380);
     document.documentElement.classList.remove("lock");
